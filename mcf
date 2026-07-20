@@ -255,7 +255,7 @@ def _icecc_installed():
              logger.warning('WARNING: ICECC package installation check failed, disabling build from using ICECC.')
              return False
 
-    except:
+    except Exception:
         logger.warning('WARNING: ICECC package installation check failed, disabling build from using ICECC.')
         return False
 
